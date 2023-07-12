@@ -20,7 +20,7 @@
 * index on `session_token, unique true`
 * index on `username, unique true`
 * `has_many tracks` 
-* `has_many songs_reviewed`
+* `has_many reviewed_songs`
 * `has_many reviews`
 * `has_many listens`
  
