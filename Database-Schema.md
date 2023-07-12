@@ -81,3 +81,15 @@
 * `belongs_to user`
 * `belongs_to album`
 * `belongs_to song`
+
+# `genres`
+| column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| name        | string    | not null              |
+| description | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+`belongs_to album`
+`belongs_to song`
