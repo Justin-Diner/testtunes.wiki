@@ -20,8 +20,8 @@
 * index on `session_token, unique true`
 * index on `username, unique true`
 * `has_many tracks` 
-* `has_many reviewed_songs`
-* `has_many reviews`
+* `has_many song_reviews`
+* `has_many artist_reviews`
 * `has_many listens`
  
 # `songs` 
@@ -71,7 +71,7 @@
 | `enjoyment`   | integer   | not null              |
 | `danceability`      | integer   | not null              |
 | `energy` | integer   | not null              |
-| `hype`      | integer   | not null              |
+| `sound_quality`      | integer   | not null              |
 | `repeatability`      | integer   | not null              |         |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
@@ -79,4 +79,5 @@
 * `song_id` references `songs`
 * `user_id` references `users`
 * `belongs_to user`
-* `belongs to songs`
+* `belongs_to album`
+* `belongs_to song`
