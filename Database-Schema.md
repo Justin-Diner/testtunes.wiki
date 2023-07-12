@@ -23,34 +23,27 @@
 * `has_many reviews`
 * `has_many listens`
  
-# `listings` 
+# `songs` 
 
-| **column Name**    | **data type** | **details**               |
-|----------------|-----------|-----------------------|
-| `id`             | bigint    | not null, primary key |
-| `host_id`        | bigint    | not null, foreign key |
-| `street_address` | string    | not null, unique      |
-| `zip_code`      | string    | not null              |
-| `city`           | string    | not null              |
-| `state`          | string    | not null              |
-| `country`        | string    | not null              |
-| `property_type`  | string    | not null              |
-| `max_guests`     | integer   | not null              |
-| `nightly_price`  | float   | not null              |
-| `cleaning_fee`   | float   | not null              |
-| `description`    | text      | not null              |
-| `num_bathrooms`  | float     | not null              |
-| `num_bedrooms`   | integer   | not null              |
-| `num_beds`       | integer   | not null              |
-| `lat`            | float     | not null              |
-| `long`           | float     | not null              |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
+| column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| artist_id   | bigint    | not null, foreign key |
+| album_id    | bigint    | foreign key           |
+| title       | string    | not null, indexed     |
+| year        | string    | not null              |
+| duration    | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+| lyrics      | string    |                       |
 
-* `host_id` references `users`
-* `belongs_to user`
+* `artist_id` references `users`
+* `album_id` references `albums`
+* `belongs_to artist`
+* `has_many listens`
+* `has_many listeners`
 
-# `reservations` 
+# `albums` 
 
 | column name        | data type       | details               |
 |--------------------|-----------------|-----------------------|
