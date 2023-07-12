@@ -42,25 +42,23 @@
 * `belongs_to artist`
 * `has_many listens`
 * `has_many listeners`
+* `has_many reviews`
 
 # `albums` 
 
-| column name        | data type       | details               |
-|--------------------|-----------------|-----------------------|
-| `id`                 | bigint          | not null, primary key |
-| `user_id`            | bigint          | not null, foreign key |
-| `listing_id`         | bigint          | not null, foreign key |
-| `num_guests`         | integer         | not null              |
-| `check_in`           | date            | not null              |
-| `check_out`          | date            | not null              |
-| `total_price`        | float           | not null              |
-| `created_at`         | datetime        | not null          |
-| `updated_at`         | datetime        | not null          |
+| column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| title       | string    | not null, indexed     |
+| artist_id   | bigint    | foreign key           |
+| year        | string    |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
-* `user_id` references `users`
-* `listing_id` references `listings`
+* `artist_id` references `users`
 * `belongs_to user`
-* `belongs_to listings`
+* `has_many listens`
+* `has_many listeners`
 
 # `reviews`
 | column Name   | data type | details               |
