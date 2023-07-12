@@ -20,6 +20,7 @@
 * index on `session_token, unique true`
 * index on `username, unique true`
 * `has_many tracks` 
+* `has_many songs_reviewed`
 * `has_many reviews`
 * `has_many listens`
  
@@ -68,15 +69,14 @@
 | `user_id`       | string    | not null, foreign key |
 | `description`   | text      | not null              |
 | `enjoyment`   | integer   | not null              |
-| `accuracy`      | integer   | not null              |
-| `communication` | integer   | not null              |
-| `location`      | integer   | not null              |
-| `check_in`      | integer   | not null              |
-| `value`         | integer   | not null              |
+| `danceability`      | integer   | not null              |
+| `energy` | integer   | not null              |
+| `hype`      | integer   | not null              |
+| `repeatability`      | integer   | not null              |         |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
 
-* `listing_id` references `listings`
+* `song_id` references `songs`
 * `user_id` references `users`
 * `belongs_to user`
-* `belongs to listing`
+* `belongs to songs`
