@@ -19,3 +19,9 @@
 * ```POST /api/reviews/``` - Create (create) a Review 
 * ```PATCH /api/reviews/:id``` - Update (update) a Review 
 * ```DELETE /api/review/:id``` - Delete (destroy) a Review
+
+## listens
+* ```POST /api/reviews/``` - Create (create) a Review 
+* ```PATCH /api/reviews/:id``` - Update (update) a Review 
+* ```DELETE /api/review/:id``` - Delete (destroy) a Review
+
