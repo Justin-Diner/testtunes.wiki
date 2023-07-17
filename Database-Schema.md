@@ -93,3 +93,14 @@
 
 `belongs_to album`
 `belongs_to song`
+
+# `listens`
+| column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| album_id    | bigint    | not null, foreign key |
+| user_id     | bigint    | not null, foreign key, indexed |
+| artist_id   | bigint    | not null, foreign key |
+| duration    | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
