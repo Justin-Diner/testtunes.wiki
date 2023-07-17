@@ -21,7 +21,8 @@
 * ```DELETE /api/review/:id``` - Delete (destroy) a Review
 
 ## listens
-* ```POST /api/reviews/``` - Create (create) a Review 
-* ```PATCH /api/reviews/:id``` - Update (update) a Review 
-* ```DELETE /api/review/:id``` - Delete (destroy) a Review
+* ```GET /api/users/:id/listens - Get (index) users listens 
+* ```POST /api/listens/``` - Create (create) a Listen 
+* ```PATCH /api/listens/:id``` - Update (update) a Listen 
+* ```DELETE /api/listens/:id``` - Delete (destroy) a Review
 
