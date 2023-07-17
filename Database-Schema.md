@@ -101,6 +101,12 @@
 | album_id    | bigint    | not null, foreign key |
 | user_id     | bigint    | not null, foreign key, indexed |
 | artist_id   | bigint    | not null, foreign key |
+| song_id     | bigint    | not null, foreign key |
 | duration    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+* `album_id` references `albums`
+* `user_id` references `users`
+* `artist_id` references `users`
+* `song_id` references `songs`
