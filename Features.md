@@ -1,5 +1,5 @@
 # List of Features 
-## Feature 1: Hosting on Render (0.5 Days)
+## Feature 1: Hosting on Render (0.5 Days) - Database. 
 ## Feature 2: Production README (0.5 Days)
 ## Feature 3: User Auth/Account Creation (2 days)
 * Users can sign up (create profile), sign in (login), log out.
